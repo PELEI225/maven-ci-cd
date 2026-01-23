@@ -3,7 +3,7 @@ pipeline{
     
     environment{
         IMAGE_NAME = "pelei225/maven-jenkins-demo"
-        DOCKERHUB8CREDENTIALS = credentials('DockerHub')
+        DOCKERHUB_CREDENTIALS = credentials('DockerHub')
     }
     stages {
         stage('checkout') {
