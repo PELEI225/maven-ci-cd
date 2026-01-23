@@ -14,7 +14,7 @@ pipeline{
         }
         stage('clean Workspace') {
             steps {
-                echo "Cleaning previous build files ... ""
+                echo "Cleaning previous build files ... "
                 sh 'mvn clean'
                 }
     }
